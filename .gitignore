@@ -1,0 +1,10 @@
+*.xlsx.bak
+*.log
+.DS_Store
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+temp/
+credentials/
+secrets/
